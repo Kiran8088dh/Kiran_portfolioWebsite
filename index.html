@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kirana DH - Full Stack Developer</title>
-    <meta name="description" content="Kirana DH - CS Graduate from PESCE Mandya | Full Stack Developer | Java Specialist">
+    <title>KiranaDH Portfolio Website</title>
+    <meta name="description" content="KiranaDH Portfolio Website - CS Graduate from PESCE Mandya | Full Stack Developer | Java Specialist">
     <link rel="stylesheet" href="styles.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -14,7 +14,7 @@
     <nav class="navbar">
         <div class="nav-container">
             <div class="nav-logo">
-                <span class="logo-text">Kirana DH</span>
+                <span class="logo-text">KiranaDH</span>
             </div>
             <ul class="nav-menu">
                 <li class="nav-item">
@@ -406,6 +406,55 @@
         </div>
     </footer>
 
+    <!-- AI Chatbot -->
+    <div id="chatbot-container">
+        <!-- Chat Button -->
+        <div id="chatbot-toggle" class="chatbot-toggle">
+            <i class="fas fa-robot"></i>
+            <span class="chatbot-badge">AI</span>
+        </div>
+        
+        <!-- Chat Window -->
+        <div id="chatbot-window" class="chatbot-window">
+            <div class="chatbot-header">
+                <div class="chatbot-title">
+                    <i class="fas fa-robot"></i>
+                    <span>AI Assistant</span>
+                </div>
+                <button id="chatbot-close" class="chatbot-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div class="chatbot-messages" id="chatbot-messages">
+                <div class="message bot-message">
+                    <div class="message-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="message-content">
+                        <p>Hello! I'm your AI assistant. I can help you learn more about Kirana DH's skills, projects, and experience. How can I assist you today?</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="chatbot-input-container">
+                <div class="chatbot-input-wrapper">
+                    <input type="text" id="chatbot-input" placeholder="Ask me anything about Kirana DH..." maxlength="500">
+                    <button id="chatbot-send" class="chatbot-send">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+                <div class="chatbot-suggestions">
+                    <button class="suggestion-btn" data-message="Tell me about Kirana's skills">Skills</button>
+                    <button class="suggestion-btn" data-message="What projects has Kirana worked on?">Projects</button>
+                    <button class="suggestion-btn" data-message="What is Kirana's educational background?">Education</button>
+                    <button class="suggestion-btn" data-message="How can I contact Kirana?">Contact</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <script src="script.js"></script>
+    <script src="chatbot.js"></script>
 </body>
 </html> 
